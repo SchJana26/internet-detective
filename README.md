@@ -14,8 +14,8 @@ Es werden keine Bibliotheken, Konten, API-Schlüssel oder Server benötigt. Die 
 
 ## Lernablauf
 
-- **Mission 1:** Verbindungen zwischen Browser, DNS-Server, IP-Adresse und Webserver selbst herstellen. Der Test gibt schrittweise Hinweise und spielt den Webseitenaufruf ab.
-- **Mission 2:** Den ausgefallenen DNS-Server erkennen, Folgen erklären und eine eigene Erklärung formulieren.
+- **Mission 1:** Browser, DNS-Server, IP-Adresse und Webserver auf eine Zeichenfläche ziehen und verbinden. Die richtigen Pfeile bleiben beim Prüfen erhalten; falsche werden entfernt. Eine eigene Erklärung in einem Textfeld ist freiwillig; zum Abschluss reichen die korrekt aufgebauten Verbindungen und die drei richtigen Verständnisantworten.
+- **Mission 2:** Drei Störungen untersuchen. Pro Fall wählen die Schüler:innen Ursache, eine von fünf Erklärungen und beantworten eine fallbezogene Frage. Die Auswahlreihenfolge wird beim erneuten Besuch gemischt; die Position der richtigen Antwort ändert sich gegenüber dem letzten Besuch.
 - **Abschluss:** Eine kurze Zusammenfassung der Rollen von DNS, IP-Adresse und HTTP.
 
 ## Bearbeiten
